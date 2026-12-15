@@ -1,6 +1,10 @@
 # Controle de Ativos de TI
 
-Protótipo de aplicação web para inventário de equipamentos e acompanhamento de manutenções.
+Protótipo em **Django e PostgreSQL** para reunir o inventário de equipamentos e o histórico de manutenção da equipe de TI.
+
+## Exemplo de atendimento
+
+Um usuário informa que o computador voltou a apresentar falhas. Com a identificação patrimonial, o técnico pode consultar o setor e o responsável pelo equipamento, conferir os serviços anteriores e registrar a nova intervenção. O histórico permanece vinculado ao equipamento mesmo quando outro técnico assume o atendimento.
 
 ## Escopo
 - Cadastro de ativos por identificação patrimonial, local, setor e responsável.
